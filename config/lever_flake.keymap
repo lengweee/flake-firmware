@@ -37,6 +37,16 @@
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <44 45>;
         };
+
+        Esc {
+            bindings = <&kp ESCAPE>;
+            key-positions = <38 39>;
+        };
+
+        Tilde {
+            bindings = <&kp GRAVE>;
+            key-positions = <45 46>;
+        };
     };
 
     macros {
@@ -163,11 +173,11 @@
 
         base {
             bindings = <
-&kp EQUAL     &kp N1        &kp N2      &kp N3          &kp N4         &kp N5          &kp N6         &kp N7     &kp N8                 &kp N9     &kp N0         &kp MINUS
-&kp TAB       &kp Q         &kp W       &kp E           &kp R          &kp T           &kp Y          &kp U      &kp I                  &kp O      &kp P          &kp BSPC
-&SwitchInput  &kp A         &kp S       &kp D           &kp F          &kp G           &kp H          &kp J      &kp K                  &kp L      &kp SEMI       &kp APOS
-&mo 1         &kp Z         &kp X       &kp C           &kp V          &kp B           &kp N          &kp M      &kp COMMA              &kp DOT    &kp FSLH       &mo 1
-              &kp LEFT_ALT  &kp ESCAPE  &kp LEFT_SHIFT  &kp BACKSPACE  &kp LEFT_GUI    &kp RIGHT_GUI  &kp ENTER  &mt RIGHT_SHIFT SPACE  &kp GRAVE  &kp RIGHT_ALT
+&kp EQUAL     &kp N1            &kp N2        &kp N3          &kp N4         &kp N5          &kp N6         &kp N7     &kp N8                 &kp N9         &kp N0             &kp MINUS
+&kp TAB       &kp Q             &kp W         &kp E           &kp R          &kp T           &kp Y          &kp U      &kp I                  &kp O          &kp P              &kp BSPC
+&SwitchInput  &kp A             &kp S         &kp D           &kp F          &kp G           &kp H          &kp J      &kp K                  &kp L          &kp SEMI           &kp APOS
+&mo 1         &kp Z             &kp X         &kp C           &kp V          &kp B           &kp N          &kp M      &kp COMMA              &kp DOT        &kp FSLH           &mo 1
+              &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp BACKSPACE  &kp LEFT_GUI    &kp RIGHT_GUI  &kp ENTER  &mt RIGHT_SHIFT SPACE  &kp RIGHT_ALT  &kp RIGHT_CONTROL
             >;
         };
 
@@ -183,11 +193,11 @@
 
         fn {
             bindings = <
-&none  &none    &none   &none   &none   &none             &none  &none       &none         &none         &none         &none
-&none  &kp F12  &kp F7  &kp F8  &kp F9  &soft_off         &bt2   &kp C_MUTE  &kp C_VOL_DN  &kp C_VOL_UP  &kp C_BRI_UP  &none
-&none  &kp F10  &kp F4  &kp F5  &kp F6  &kp CAPS          &bt1   &kp RSHFT   &kp RCTRL     &kp RALT      &kp RGUI      &none
-&none  &kp F11  &kp F1  &kp F2  &kp F3  &none             &bt0   &kp C_PP    &kp C_PREV    &kp C_NEXT    &kp C_BRI_DN  &none
-       &trans   &trans  &trans  &trans  &none             &none  &trans      &trans        &trans        &trans
+&none  &none    &none   &none   &none   &none        &none  &none       &none         &none         &none         &none
+&none  &kp F12  &kp F7  &kp F8  &kp F9  &soft_off    &bt2   &kp C_MUTE  &kp C_VOL_DN  &kp C_VOL_UP  &kp C_BRI_UP  &none
+&none  &kp F10  &kp F4  &kp F5  &kp F6  &kp CAPS     &bt1   &kp RSHFT   &kp RCTRL     &kp RALT      &kp RGUI      &none
+&none  &kp F11  &kp F1  &kp F2  &kp F3  &none        &bt0   &kp C_PP    &kp C_PREV    &kp C_NEXT    &kp C_BRI_DN  &none
+       &trans   &trans  &trans  &trans  &none        &none  &trans      &trans        &trans        &trans
             >;
         };
 
