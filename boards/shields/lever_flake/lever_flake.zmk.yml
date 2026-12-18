@@ -6,7 +6,6 @@ url: https://github.com/lever-tech/flake
 requires: [pro_micro]
 features:
   - keys
-  - studio
 siblings:
   - lever_flake_left
   - lever_flake_right
