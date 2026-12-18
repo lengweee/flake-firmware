@@ -3,7 +3,7 @@ id: lever_flake
 name: Lever Flake
 type: shield
 url: https://github.com/lever-tech/flake
-requires: [xiao_ble//zmk]
+requires: [pro_micro]
 features:
   - keys
   - studio
