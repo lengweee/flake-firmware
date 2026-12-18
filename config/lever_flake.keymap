@@ -18,21 +18,24 @@
             layers = <2>;
         };
 
-        enter_gaming {
-            bindings = <&sl 3>;
-            key-positions = <26 15 28>;
-            layers = <2>;
+        Copy {
+            bindings = <&Copy>;
+            key-positions = <39 40>;
         };
 
-        leave_gaming {
-            bindings = <&sl 0>;
-            key-positions = <31 20 33>;
+        Paste {
+            bindings = <&Paste>;
+            key-positions = <40 41>;
         };
 
-        grave {
-            bindings = <&kp GRAVE>;
-            key-positions = <13 25>;
-            layers = <3>;
+        LBracket {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <43 44>;
+        };
+
+        RBracket {
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <44 45>;
         };
     };
 
@@ -70,6 +73,41 @@
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 4 &bt BT_CLR>;
             label = "BT_CLR_4";
+        };
+
+        Copy: Copy {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LG(C)>;
+            label = "COPY";
+        };
+
+        Paste: Paste {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LG(V)>;
+            label = "PASTE";
+        };
+
+        LTab: LTab {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LG(LS(LEFT_BRACKET))>;
+            label = "LTAB";
+        };
+
+        RTab: RTab {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LG(LS(RIGHT_BRACKET))>;
+            label = "RTAB";
+        };
+
+        SwitchInput: SwitchInput {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp RA(LC(SPACE))>;
+            label = "SWITCHINPUT";
         };
     };
 
@@ -125,11 +163,11 @@
 
         base {
             bindings = <
-&kp EQUAL  &kp N1        &kp N2      &kp N3          &kp N4         &kp N5          &kp N6         &kp N7     &kp N8                 &kp N9     &kp N0         &kp MINUS
-&kp TAB    &kp Q         &kp W       &kp E           &kp R          &kp T           &kp Y          &kp U      &kp I                  &kp O      &kp P          &kp BSPC
-&kp TAB    &kp A         &kp S       &kp D           &kp F          &kp G           &kp H          &kp J      &kp K                  &kp L      &kp SEMI       &kp APOS
-&mo 1      &kp Z         &kp X       &kp C           &kp V          &kp B           &kp N          &kp M      &kp COMMA              &kp DOT    &kp FSLH       &mo 1
-           &kp LEFT_ALT  &kp ESCAPE  &kp LEFT_SHIFT  &kp BACKSPACE  &kp LEFT_GUI    &kp RIGHT_GUI  &kp ENTER  &mt RIGHT_SHIFT SPACE  &kp GRAVE  &kp RIGHT_ALT
+&kp EQUAL     &kp N1        &kp N2      &kp N3          &kp N4         &kp N5          &kp N6         &kp N7     &kp N8                 &kp N9     &kp N0         &kp MINUS
+&kp TAB       &kp Q         &kp W       &kp E           &kp R          &kp T           &kp Y          &kp U      &kp I                  &kp O      &kp P          &kp BSPC
+&SwitchInput  &kp A         &kp S       &kp D           &kp F          &kp G           &kp H          &kp J      &kp K                  &kp L      &kp SEMI       &kp APOS
+&mo 1         &kp Z         &kp X       &kp C           &kp V          &kp B           &kp N          &kp M      &kp COMMA              &kp DOT    &kp FSLH       &mo 1
+              &kp LEFT_ALT  &kp ESCAPE  &kp LEFT_SHIFT  &kp BACKSPACE  &kp LEFT_GUI    &kp RIGHT_GUI  &kp ENTER  &mt RIGHT_SHIFT SPACE  &kp GRAVE  &kp RIGHT_ALT
             >;
         };
 
